@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Krabs Engineering™</title>
+<meta name="description" content="Get in touch with Krabs Engineering to discuss a project, partnership or job opportunity." />
+<link rel="icon" href="assets/logo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.jpg" alt="Krabs Engineering logo" />
+      <span class="brand-text">KRABS<span>Engineering™</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Start a project</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb">HOME / CONTACT</p>
+      <h1>Let's talk</h1>
+      <p>Whether you're a client, investor, partner or future teammate — tell us what's on your mind and the right person will follow up.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container two-col" style="align-items:flex-start;">
+
+      <div class="reveal">
+        <div id="form-status" role="status"></div>
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+            <div class="full">
+              <label for="reason">Reason for contact</label>
+              <select id="reason" name="reason">
+                <option>General inquiry</option>
+                <option>New project</option>
+                <option>Partnership</option>
+                <option>Investor relations</option>
+                <option>Careers</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div class="full">
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <p class="form-note">This is a static front-end form — wire the submit handler in js/main.js to your backend or form service to receive messages.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <p class="eyebrow">Details</p>
+        <h2 style="margin-bottom:6px;">Reach us directly</h2>
+        <div class="contact-detail">
+          <span class="label">Email</span>
+          <span>hello@krabsengineering.com</span>
+        </div>
+        <div class="contact-detail">
+          <span class="label">Phone</span>
+          <span>+1 (000) 000-0000</span>
+        </div>
+        <div class="contact-detail">
+          <span class="label">Office</span>
+          <span>Headquarters — address on request</span>
+        </div>
+        <div class="contact-detail">
+          <span class="label">Social</span>
+          <span>LinkedIn · X · GitHub</span>
+        </div>
+
+        <div style="margin-top:28px; border:1px dashed var(--mist-200); border-radius:var(--radius); overflow:hidden;">
+          <iframe
+            title="Map"
+            src="https://www.google.com/maps?q=headquarters&output=embed"
+            width="100%" height="260" style="border:0; display:block;"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/logo.jpg" alt="Krabs Engineering logo" />
+          <span>Krabs Engineering™</span>
+        </div>
+        <p style="max-width:32ch; font-size:0.9rem;">Innovative engineering solutions across software, cloud, AI and infrastructure.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="projects.html#twit-cloud">Twit Cloud™</a></li>
+          <li><a href="projects.html#twit-search">Twit Search™</a></li>
+          <li><a href="projects.html#nexus-cloud-core">Nexus Cloud Core™</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>hello@krabsengineering.com</li>
+          <li>+1 (000) 000-0000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Krabs Engineering™. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+        <a href="#" aria-label="GitHub">gh</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
